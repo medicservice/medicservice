@@ -4,6 +4,7 @@
  * Installazione: <script src="/natale.js" defer></script> prima di </body>.
  * Si accende e si spegne da sola con le date qui sotto.
  * Anteprima prima della data: aggiungere ?natale=1 all'indirizzo.
+ * Resta accesa anche cambiando pagina, fino alla chiusura della scheda.
  */
 (function () {
   'use strict';
@@ -31,7 +32,10 @@
   };
 
   /* ===== QUANDO ACCENDERSI ===== */
-  var forza = /[?&]natale=1/.test(location.search) || window.NATALE_FORZA;
+  var inUrl = /[?&]natale=1/.test(location.search);
+  try { if (inUrl) sessionStorage.setItem('ms-natale-preview', '1'); } catch (e) {}
+  var forza = inUrl || window.NATALE_FORZA;
+  try { if (!forza && sessionStorage.getItem('ms-natale-preview') === '1') forza = true; } catch (e) {}
   var d = new Date();
   var oggi = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
   if (!forza && (oggi < CONFIG.dal || oggi > CONFIG.al)) return;
@@ -405,9 +409,24 @@
     requestAnimationFrame(loop);
   }
 
+  /* I link interni tengono ?natale=1, così l'anteprima non si perde nel menu. */
+  function tieniAnteprimaNeiLink() {
+    var links = document.querySelectorAll('a[href]');
+    for (var i = 0; i < links.length; i++) {
+      var href = links[i].getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(href)) continue;
+      var url;
+      try { url = new URL(href, location.href); } catch (e) { continue; }
+      if (url.origin !== location.origin || url.searchParams.get('natale') === '1') continue;
+      url.searchParams.set('natale', '1');
+      links[i].setAttribute('href', url.pathname + url.search + url.hash);
+    }
+  }
+
   /* ===== AVVIO ===== */
   function avvia() {
     aggiungiStile();
+    tieniAnteprimaNeiLink();
     if (spento) { interruttore(true); return; }
     mettiCappelli();
     neveSulMenu();
