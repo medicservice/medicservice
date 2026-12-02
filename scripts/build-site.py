@@ -1126,7 +1126,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="/anatomy-icons.js?v=8"></script>
 <script src="/image-slot.js?v=2"></script>
 <script src="/site.js?v={sitejs_v}"></script>
-{resize}{stick_obs_comment}{STICK_OBSERVER}</body>
+{resize}{stick_obs_comment}{STICK_OBSERVER}
+<script src="/natale.js" defer></script>
+</body>
 </html>
 """
     return html
