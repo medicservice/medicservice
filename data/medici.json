@@ -2405,6 +2405,57 @@
     "quote": "\"La vista è il senso che diamo più per scontato, finché non ce ne prendiamo davvero cura.\""
   },
   {
+    "surname": "Olla",
+    "display": "Dr.ssa Federica Olla",
+    "specs": [
+      "Gastroenterologia"
+    ],
+    "cats": [
+      "visite"
+    ],
+    "catLabels": [
+      "Visite Specialistiche"
+    ],
+    "slug": "olla",
+    "bio": [
+      {
+        "text": "La Dr.ssa Federica Olla è specialista in Gastroenterologia. Segue chi ha disturbi dell'apparato digerente, recenti o di lunga data: dalla raccolta della storia clinica e dalla lettura degli esami già fatti arriva a un'indicazione chiara sugli eventuali esami da fare e sul piano di cura."
+      },
+      {
+        "text": "L'ambito di maggiore esperienza della dottoressa sono le malattie infiammatorie croniche intestinali (MICI): malattia di Crohn e rettocolite ulcerosa. Segue sia l'inquadramento di chi ha un sospetto di MICI sia i pazienti con malattia già diagnosticata, comprese la scelta e il monitoraggio delle terapie avanzate (farmaci biologici e piccole molecole)."
+      },
+      {
+        "text": "Si occupa anche di celiachia, sia nella diagnosi sia nel follow-up, e delle malattie del fegato, come gli esami del fegato alterati e la steatosi epatica (fegato grasso)."
+      }
+    ],
+    "cura": {
+      "items": [
+        "Visita gastroenterologica",
+        "Visita gastroenterologica di controllo",
+        "Inquadramento e follow-up delle MICI (Crohn e rettocolite ulcerosa)",
+        "Inquadramento e follow-up della celiachia",
+        "Valutazione degli esami del fegato alterati e della steatosi epatica"
+      ]
+    },
+    "competenze": {
+      "tags": [
+        "Malattia di Crohn",
+        "Rettocolite ulcerosa",
+        "Celiachia",
+        "Reflusso gastroesofageo e dispepsia",
+        "Sindrome dell'intestino irritabile, stitichezza e diarrea",
+        "Steatosi epatica (fegato grasso) e transaminasi alte",
+        "Anemia e carenza di ferro da indagare"
+      ]
+    },
+    "prenota": {
+      "miodottore": {
+        "href": "https://www.miodottore.it/federica-olla/gastroenterologo/oristano",
+        "doctor": "federica-olla"
+      }
+    }
+  },
+  {
     "surname": "Onali",
     "display": "Dr. Sebastiano Onali",
     "specs": [
