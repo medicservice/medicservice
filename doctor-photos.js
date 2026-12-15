@@ -26,6 +26,7 @@
     Monni: "monni.webp",
     Mirai: "mirai.webp",
     Onali: "onali.webp",
+    Olla: "olla-20261215-1129.webp",
   };
 
   function isFemaleDoctor(display) {
