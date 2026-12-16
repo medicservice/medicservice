@@ -2291,6 +2291,58 @@
     "photoFile": "monni.webp"
   },
   {
+    "surname": "Montisci",
+    "display": "Dr. Daniele Montisci",
+    "specs": [
+      "Radiologia"
+    ],
+    "cats": [
+      "diagnostica"
+    ],
+    "catLabels": [
+      "Diagnostica per Immagini"
+    ],
+    "slug": "montisci",
+    "bio": [
+      {
+        "text": "Il Dr. Daniele Montisci è medico radiologo e al Medic Service di Oristano si occupa di ecografie."
+      },
+      {
+        "text": "Esegue ecografie dell'addome, dei reni e della vescica, della tiroide e del collo, dei linfonodi, dei testicoli e dei tessuti molli."
+      }
+    ],
+    "cura": {
+      "items": [
+        "Ecografia addome completo",
+        "Ecografia addome superiore",
+        "Ecografia pelvica sovrapubica",
+        "Ecografia renale e vescicale",
+        "Ecografia della parete addominale e inguinale",
+        "Ecografia ed ecocolordoppler della tiroide",
+        "Ecografia di collo, linfonodi e ghiandole salivari",
+        "Ecografia ed ecocolordoppler scrotale",
+        "Ecografia di cute e tessuti molli"
+      ]
+    },
+    "competenze": {
+      "tags": [
+        "Addome",
+        "Reni e vie urinarie",
+        "Tiroide e collo",
+        "Linfonodi",
+        "Testicoli",
+        "Tessuti molli"
+      ]
+    },
+    "prenota": {
+      "miodottore": {
+        "href": "https://www.miodottore.it/daniele-montisci/radiologo/oristano",
+        "doctor": "daniele-montisci"
+      }
+    },
+    "quote": "\"Un'ecografia è utile quando risponde a una domanda precisa: per questo parto sempre dalla storia del paziente.\""
+  },
+  {
     "surname": "Mura",
     "display": "Dr. Pierpaolo Mura",
     "specs": [
