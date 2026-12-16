@@ -4099,6 +4099,62 @@
     "quote": "\"Un percorso di cura trasparente è il primo passo per il benessere visivo duraturo.\""
   },
   {
+    "surname": "Solinas",
+    "display": "Dr. Paolo Solinas",
+    "specs": [
+      "Dermatologia"
+    ],
+    "cats": [
+      "visite"
+    ],
+    "catLabels": [
+      "Visite Specialistiche"
+    ],
+    "slug": "solinas",
+    "bio": [
+      {
+        "text": "Il Dr. Paolo Solinas è dermatologo. Si occupa delle malattie della pelle, dei capelli e delle unghie e delle malattie veneree."
+      },
+      {
+        "text": "Ha particolare competenza nel controllo dei nei e nella diagnosi precoce delle lesioni maligne della pelle."
+      },
+      {
+        "text": "Si occupa anche di dermochirurgia: asporta lesioni benigne e maligne della pelle, come tumori cutanei, cisti e lipomi."
+      }
+    ],
+    "cura": {
+      "items": [
+        "Visita dermatologica",
+        "Visita dermatologica di controllo",
+        "Mappatura dei nei",
+        "Biopsia cutanea",
+        "Asportazione di nei, cisti e lipomi",
+        "Asportazione di verruche e condilomi",
+        "Asportazione di tumori della pelle"
+      ]
+    },
+    "competenze": {
+      "tags": [
+        "Acne e rosacea",
+        "Dermatite atopica",
+        "Psoriasi",
+        "Alopecia",
+        "Micosi",
+        "Verruche",
+        "Herpes zoster",
+        "Cisti sebacee",
+        "Epitelioma"
+      ]
+    },
+    "prenota": {
+      "miodottore": {
+        "href": "https://www.miodottore.it/paolo-solinas/dermatologo/oristano",
+        "doctor": "paolo-solinas"
+      }
+    },
+    "quote": "\"Controllare i nei con regolarità è un gesto semplice, che aiuta a riconoscere presto ciò che merita attenzione.\""
+  },
+  {
     "surname": "Spiga",
     "display": "Dr. Mauro Spiga",
     "specs": [
