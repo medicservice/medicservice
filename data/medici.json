@@ -68,7 +68,8 @@
     "prenota": {
       "miodottore": {
         "href": "https://www.miodottore.it/tommaso-atzeni/dermatologo/oristano",
-        "doctor": "tommaso-atzeni"
+        "doctor": "tommaso-atzeni",
+        "calendarId": "1174839"
       }
     },
     "quote": "\"La pelle va seguita a ogni età: conoscerla e controllarla è il primo passo della prevenzione.\""
