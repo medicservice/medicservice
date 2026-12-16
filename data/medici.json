@@ -1891,7 +1891,8 @@
     "prenota": {
       "miodottore": {
         "href": "https://www.miodottore.it/profilo/paolo-manca-2",
-        "doctor": "paolo-manca-2"
+        "doctor": "paolo-manca-2",
+        "calendarId": "1179881"
       }
     },
     "quote": "\"Una buona visita cardiologica deve permettere al paziente di comprendere con chiarezza la propria condizione e le possibili opzioni terapeutiche.\""
