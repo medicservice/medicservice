@@ -1,5 +1,79 @@
 [
   {
+    "surname": "Atzeni",
+    "display": "Dr. Tommaso Andrea Atzeni",
+    "specs": [
+      "Dermatologia"
+    ],
+    "cats": [
+      "visite"
+    ],
+    "catLabels": [
+      "Visite Specialistiche"
+    ],
+    "slug": "atzeni",
+    "bio": [
+      {
+        "text": "Il Dr. Tommaso Andrea Atzeni è specialista in Dermatologia e Venereologia. Segue adulti e bambini, con particolare attenzione alla prevenzione e alla diagnosi precoce dei tumori della pelle."
+      },
+      {
+        "text": "Nella dermochirurgia oncologica ha eseguito come primo operatore oltre 1.000 interventi e più di 60 ricostruzioni complesse con lembi o innesti di pelle."
+      },
+      {
+        "text": "Segue anche i disturbi dei capelli e del cuoio capelluto (tricologia) e le malattie della pelle di bambini e adolescenti."
+      }
+    ],
+    "formazione": {
+      "items": [
+        {
+          "title": "Specializzazione in Dermatologia e Venereologia"
+        },
+        {
+          "title": "Università degli Studi di Cagliari"
+        },
+        {
+          "title": "Dermochirurgia e dermatologia pediatrica",
+          "text": "Ospedale Oncologico Businco."
+        },
+        {
+          "title": "Dermochirurgia",
+          "text": "ASST Gallarate."
+        }
+      ]
+    },
+    "cura": {
+      "items": [
+        "Visita dermatologica",
+        "Visita dermatologica di controllo",
+        "Visita dermatologica pediatrica",
+        "Visita tricologica",
+        "Mappatura dei nei",
+        "Asportazione di nei, cisti e neoformazioni",
+        "Asportazione di tumori della pelle"
+      ]
+    },
+    "competenze": {
+      "tags": [
+        "Melanoma e tumori della pelle",
+        "Dermatite atopica ed eczema",
+        "Acne",
+        "Alopecia areata e androgenetica",
+        "Vitiligine",
+        "Micosi",
+        "Verruche e mollusco contagioso",
+        "Lichen planus",
+        "Malattie sessualmente trasmissibili"
+      ]
+    },
+    "prenota": {
+      "miodottore": {
+        "href": "https://www.miodottore.it/tommaso-atzeni/dermatologo/oristano",
+        "doctor": "tommaso-atzeni"
+      }
+    },
+    "quote": "\"La pelle va seguita a ogni età: conoscerla e controllarla è il primo passo della prevenzione.\""
+  },
+  {
     "surname": "Cabras",
     "display": "Dr. Sergio Cabras",
     "specs": [
