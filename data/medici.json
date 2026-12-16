@@ -1750,6 +1750,78 @@
     "photoFile": "maleddu.webp"
   },
   {
+    "surname": "Manca",
+    "display": "Dr. Paolo Manca",
+    "specs": [
+      "Cardiologia"
+    ],
+    "cats": [
+      "visite"
+    ],
+    "catLabels": [
+      "Visite Specialistiche"
+    ],
+    "slug": "manca",
+    "bio": [
+      {
+        "text": "Il Dr. Paolo Manca è specialista in Cardiologia. Si occupa soprattutto di scompenso cardiaco, cardiomiopatie e malattie infiammatorie del cuore, oltre a ipertensione, aritmie, cardiopatia ischemica e malattie delle valvole."
+      },
+      {
+        "text": "Ha lavorato nella Terapia Intensiva Cardiologica dell'Ospedale Papa Giovanni XXIII di Bergamo e, dal 2023 all'ottobre 2026, nell'Unità di Cardiologia Clinica e dell'Insufficienza Cardiaca dell'ISMETT di Palermo. Da novembre 2026 è cardiologo all'Ospedale Businco di Cagliari. È autore di oltre 60 pubblicazioni su riviste scientifiche internazionali."
+      },
+      {
+        "text": "Durante la visita dà importanza all'ascolto e a una comunicazione chiara, perché il paziente capisca la propria condizione e scelga insieme al medico il percorso di cura."
+      }
+    ],
+    "formazione": {
+      "items": [
+        {
+          "title": "Laurea in Medicina e Chirurgia",
+          "text": "Università degli Studi di Cagliari, 2016, 110 e lode."
+        },
+        {
+          "title": "Specializzazione in Cardiologia",
+          "text": "Università degli Studi di Trieste, 2021, 50 e lode."
+        },
+        {
+          "title": "Certificato Heart Failure Association",
+          "text": "Per il trattamento dei pazienti con scompenso cardiaco."
+        },
+        {
+          "title": "Esperienze all'estero",
+          "text": "Poznan, Málaga, Lipsia e Columbia University di New York."
+        }
+      ]
+    },
+    "cura": {
+      "items": [
+        "Prima visita cardiologica con ECG",
+        "Visita cardiologica con ECG ed ecocardiogramma",
+        "Ecocardiogramma color doppler",
+        "Visita cardiologica di controllo"
+      ]
+    },
+    "competenze": {
+      "tags": [
+        "Scompenso cardiaco",
+        "Cardiomiopatie",
+        "Miocardite e pericardite",
+        "Cardiopatia ischemica",
+        "Ipertensione arteriosa",
+        "Valvulopatie",
+        "Aritmie e fibrillazione atriale",
+        "Ipertensione polmonare"
+      ]
+    },
+    "prenota": {
+      "miodottore": {
+        "href": "https://www.miodottore.it/profilo/paolo-manca-2",
+        "doctor": "paolo-manca-2"
+      }
+    },
+    "quote": "\"Una buona visita cardiologica deve permettere al paziente di comprendere con chiarezza la propria condizione e le possibili opzioni terapeutiche.\""
+  },
+  {
     "surname": "Manconi",
     "display": "Dr.ssa Anna Rita Manconi",
     "specs": [
