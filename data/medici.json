@@ -921,7 +921,6 @@
     "competenze": {
       "eyebrow": "Patologie trattate",
       "title": "Le condizioni che seguo.",
-      "intro": null,
       "tags": [
         "Patologie muscoloscheletriche",
         "Patologie post-chirurgiche"
@@ -958,7 +957,8 @@
       "resizeExtraBlank": false
     },
     "quote": "\"Il paziente non deve dipendere da me: deve imparare a fidarsi di nuovo del proprio corpo.\"",
-    "photoFile": "concas.webp"
+    "photoFile": "concas.webp",
+    "nascosto": true
   },
   {
     "surname": "Corona",
