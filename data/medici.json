@@ -2651,7 +2651,8 @@
     "prenota": {
       "miodottore": {
         "href": "https://www.miodottore.it/federica-olla/gastroenterologo/oristano",
-        "doctor": "federica-olla"
+        "doctor": "federica-olla",
+        "calendarId": "1188230"
       }
     },
     "photoFile": "olla-20261215-1129.webp",
