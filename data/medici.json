@@ -523,7 +523,7 @@
     "metaDescription": "Dr. Gian Marco Capitta, chiropratica a Oristano presso Medic Service. Scopri specializzazioni e prenota online la tua visita.",
     "stylesVersion": "9",
     "siteJsVersion": "6",
-    "photoSrc": "/assets/photos/generic_medic_male.png",
+    "photoFile": "capitta-20261217-0816.webp",
     "photoPlaceholder": "",
     "dataSpec": "Chiropratica",
     "subtitle": "Specialista in Chiropratica",
@@ -555,7 +555,6 @@
     "competenze": {
       "eyebrow": "Patologie trattate",
       "title": "Le condizioni che seguo.",
-      "intro": null,
       "tags": [
         "Ernia del disco",
         "Lombalgia",
