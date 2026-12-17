@@ -178,7 +178,7 @@ window.DISPLAY_DATA = {
     "Consulenza geriatrica",
     "Valutazione CAF e VMD (test MMSE, GDS, BADL/IADL)"
    ],
-   "photo": "/assets/photos/cherchi-20261217-0805.webp",
+   "photo": "/assets/photos/cherchi-20261217-0812.webp",
    "hasPhoto": true,
    "url": "https://medicservice.it/medici/cherchi/?tv#prenota",
    "direct": true,
