@@ -380,7 +380,7 @@ window.DISPLAY_DATA = {
     "ECG",
     "Ecocardiogramma"
    ],
-   "photo": "/assets/photos/mangatia-20261217-0807.webp",
+   "photo": "/assets/photos/mangatia-20261217-0810.webp",
    "hasPhoto": true,
    "url": "https://medicservice.it/medici/mangatia/?tv#prenota",
    "direct": true,
