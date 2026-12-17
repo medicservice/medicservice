@@ -28,6 +28,7 @@
     Atzeni: "atzeni-20261217-0804.webp",
     Cherchi: "cherchi-20261217-0805.webp",
     Franceschi: "franceschi-20261217-0807.webp",
+    Mangatia: "mangatia-20261217-0807.webp",
     Olla: "olla-20261215-1129.webp",
   };
 
