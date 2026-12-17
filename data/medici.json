@@ -873,7 +873,7 @@
     "metaDescription": "Dr.ssa Federica Cherchi, geriatria a Oristano presso Medic Service. Scopri specializzazioni e prenota online la tua visita.",
     "stylesVersion": "9",
     "siteJsVersion": "6",
-    "photoSrc": "/assets/photos/generic_medic_female.png",
+    "photoFile": "cherchi-20261217-0805.webp",
     "photoPlaceholder": "",
     "dataSpec": "Geriatria",
     "subtitle": "Specialista in Geriatria",
@@ -905,7 +905,6 @@
     "competenze": {
       "eyebrow": "Patologie trattate",
       "title": "Le condizioni che seguo.",
-      "intro": null,
       "tags": [
         "Deficit cognitivi",
         "Rischio caduta",
