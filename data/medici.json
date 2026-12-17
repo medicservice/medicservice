@@ -3960,7 +3960,7 @@
     "metaDescription": "Dr. Michele Russo, fisiatria a Oristano presso Medic Service. Scopri specializzazioni e prenota online la tua visita.",
     "stylesVersion": "9",
     "siteJsVersion": "6",
-    "photoSrc": "/assets/photos/generic_medic_male.png",
+    "photoFile": "russo-20261217-0819.webp",
     "photoPlaceholder": "",
     "dataSpec": "Fisiatria",
     "subtitle": "Specialista in Fisiatria",
@@ -3993,7 +3993,6 @@
     "competenze": {
       "eyebrow": "Aree di competenza",
       "title": "Specializzazioni e ambiti.",
-      "intro": null,
       "tags": [
         "Patologie degenerative articolari e neurologiche"
       ]
