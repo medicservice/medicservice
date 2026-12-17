@@ -26,6 +26,7 @@
     Mirai: "mirai.webp",
     Onali: "onali.webp",
     Atzeni: "atzeni-20261217-0814.webp",
+    Capitta: "capitta-20261217-0816.webp",
     Cherchi: "cherchi-20261217-0812.webp",
     Franceschi: "franceschi-20261217-0811.webp",
     Mangatia: "mangatia-20261217-0810.webp",
