@@ -31,6 +31,7 @@
     Franceschi: "franceschi-20261217-0811.webp",
     Mangatia: "mangatia-20261217-0810.webp",
     Olla: "olla-20261215-1129.webp",
+    Russo: "russo-20261217-0819.webp",
   };
 
   function isFemaleDoctor(display) {
