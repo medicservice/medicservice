@@ -1999,7 +1999,7 @@
     "metaDescription": "Dr. Paolo Mangatia, cardiologia a Oristano presso Medic Service. Scopri specializzazioni e prenota online la tua visita.",
     "stylesVersion": "9",
     "siteJsVersion": "6",
-    "photoSrc": "/assets/photos/generic_medic_male.png",
+    "photoFile": "mangatia-20261217-0807.webp",
     "photoPlaceholder": "",
     "dataSpec": "Cardiologia",
     "subtitle": "Specialista in Cardiologia",
@@ -2035,7 +2035,6 @@
     "competenze": {
       "eyebrow": "Patologie trattate",
       "title": "Le condizioni che seguo.",
-      "intro": null,
       "tags": [
         "Cardiomiopatie",
         "Scompenso cardiaco",
