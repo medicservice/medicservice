@@ -17,7 +17,7 @@ window.DISPLAY_DATA = {
     "Asportazione di nei, cisti e neoformazioni",
     "Asportazione di tumori della pelle"
    ],
-   "photo": "/assets/photos/atzeni-20261217-0804.webp",
+   "photo": "/assets/photos/atzeni-20261217-0814.webp",
    "hasPhoto": true,
    "url": "https://medicservice.it/medici/atzeni/?tv#prenota",
    "direct": true,

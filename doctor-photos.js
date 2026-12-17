@@ -25,7 +25,7 @@
     Monni: "monni.webp",
     Mirai: "mirai.webp",
     Onali: "onali.webp",
-    Atzeni: "atzeni-20261217-0804.webp",
+    Atzeni: "atzeni-20261217-0814.webp",
     Cherchi: "cherchi-20261217-0812.webp",
     Franceschi: "franceschi-20261217-0811.webp",
     Mangatia: "mangatia-20261217-0810.webp",
