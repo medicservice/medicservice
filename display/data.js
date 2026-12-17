@@ -277,7 +277,7 @@ window.DISPLAY_DATA = {
    "prestazioni": [
     "Percorsi terapeutici antalgici"
    ],
-   "photo": "/assets/photos/franceschi-20261217-0807.webp",
+   "photo": "/assets/photos/franceschi-20261217-0811.webp",
    "hasPhoto": true,
    "url": "https://medicservice.it/medici/franceschi/?tv#prenota",
    "direct": true,
